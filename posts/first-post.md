@@ -19,23 +19,18 @@ tags:
 ></iframe>
 
 <video controls width="560">
-  <source src="https://www.youtube.com/embed/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1" type="video/mp4">
+  <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
 </video>
 
 <audio controls>
-  <source src="https://soundcloud.com/randommynd/lament-for-a-warriors-soul?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" type="audio/mpeg">
+  <source
+    src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    type="audio/mpeg"
+  >
 </audio>
 
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A491464560&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/randommynd" title="RandomMind" target="_blank" style="color: #cccccc; text-decoration: none;">RandomMind</a> · <a href="https://soundcloud.com/randommynd/lament-for-a-warriors-soul" title="Lament For A Warrior&#x27;s Soul (Free Download, CC0 license)" target="_blank" style="color: #cccccc; text-decoration: none;">Lament For A Warrior&#x27;s Soul (Free Download, CC0 license)</a></div>
 --
-
-<iframe
-  src="https://soundcloud.com/randommynd/lament-for-a-warriors-soul?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
-  width="560"
-  height="315"
-  title="YouTube video"
-  allowfullscreen
-></iframe>
 
 This is my first blog post. I'm excited to share my thoughts, ideas, and experiences here.
 
