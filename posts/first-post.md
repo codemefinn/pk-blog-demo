@@ -23,12 +23,14 @@ tags:
 </video>
 
 <audio controls>
-  <source src="https://soundcloud.com/randommynd/exploration-free-download-cc0-license" type="audio/mpeg">
+  <source src="https://soundcloud.com/randommynd/lament-for-a-warriors-soul?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" type="audio/mpeg">
 </audio>
+
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A491464560&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/randommynd" title="RandomMind" target="_blank" style="color: #cccccc; text-decoration: none;">RandomMind</a> · <a href="https://soundcloud.com/randommynd/lament-for-a-warriors-soul" title="Lament For A Warrior&#x27;s Soul (Free Download, CC0 license)" target="_blank" style="color: #cccccc; text-decoration: none;">Lament For A Warrior&#x27;s Soul (Free Download, CC0 license)</a></div>
 --
 
 <iframe
-  src="https://soundcloud.com/embed/randommynd/exploration-free-download-cc0-license"
+  src="https://soundcloud.com/randommynd/lament-for-a-warriors-soul?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
   width="560"
   height="315"
   title="YouTube video"
