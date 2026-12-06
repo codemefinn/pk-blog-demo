@@ -28,7 +28,7 @@ tags:
 --
 
 <iframe
-  src="https://soundcloud.com/randommynd/exploration-free-download-cc0-license"
+  src="https://soundcloud.com/embed/randommynd/exploration-free-download-cc0-license"
   width="560"
   height="315"
   title="YouTube video"
