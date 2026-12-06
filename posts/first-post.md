@@ -10,6 +10,8 @@ tags:
 
 ## Welcome to My Blog
 
+![vedio](https://www.youtube.com/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1)
+
 This is my first blog post. I'm excited to share my thoughts, ideas, and experiences here.
 
 ### Why I Started This Blog
