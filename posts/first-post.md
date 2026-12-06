@@ -10,9 +10,29 @@ tags:
 
 ## Welcome to My Blog
 
-![audio-1](https://soundcloud.com/ehrling/ehrling-sthlm-sunset)
+<iframe
+  src="https://www.youtube.com/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1"
+  width="560"
+  height="315"
+  title="YouTube video"
+  allowfullscreen
+></iframe>
 
-This is my first blog post. I'm excited to share my thoughts, ideas, and experiences here.
+<video controls width="560">
+  <source src="https://www.youtube.com/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1" type="video/mp4">
+</video>
+
+<audio controls>
+  <source src="https://soundcloud.com/randommynd/exploration-free-download-cc0-license" type="audio/mpeg">
+</audio>
+--
+
+<script>alert("test")</script>
+<iframe src="javascript:alert(1)"></iframe>
+<iframe src="https://www.youtube.com/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1" onload="alert(1)"></iframe>
+--
+
+This is my first blog<iframe src="https://www.youtube.com/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1"></iframe> post. I'm excited to share my thoughts, ideas, and experiences here.
 
 ### Why I Started This Blog
 
