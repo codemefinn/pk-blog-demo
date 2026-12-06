@@ -10,7 +10,7 @@ tags:
 
 ## Welcome to My Blog
 
-![audio]([https://www.youtube.com/watch?v=6stlCkUDG_s&list=PL4Gr5tOAPttLOY9IrWVjJlv4CtkYI5cI_&index=1](https://soundcloud.com/ehrling/ehrling-sthlm-sunset))
+![audio-1](https://soundcloud.com/ehrling/ehrling-sthlm-sunset)
 
 This is my first blog post. I'm excited to share my thoughts, ideas, and experiences here.
 
