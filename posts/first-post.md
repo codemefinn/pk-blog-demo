@@ -18,6 +18,13 @@ tags:
   allowfullscreen
 ></iframe>
 
+<iframe
+  src="https://www.adobe.com/support/products/enterprise/knowledgecenter/media/c4611_sample_explain.pdf"
+  width="100%"
+  height="600"
+  title="PDF Preview"
+></iframe>
+
 <video controls width="560">
   <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
 </video>
